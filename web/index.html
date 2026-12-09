@@ -1,1 +1,52 @@
-<h1>Housing Passport</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Housing Passport | LA County Dependency Navigator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">Los Angeles County Pilot • Open-Source Civic Tech</span>
+      <h1>Housing Passport</h1>
+      <p class="subtitle">Removing invisible administrative & financial barriers to housing access through dependency-ordered navigation.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>1. Select Your Current Housing Barriers</h2>
+      <p class="helper-text">Choose all obstacles preventing you from securing or keeping housing. Our dependency engine will order your action plan to avoid bureaucratic Catch-22s.</p>
+      
+      <form id="barrier-form" class="barrier-grid">
+        <!-- Checkboxes populated dynamically from barriers.json -->
+      </form>
+
+      <div class="actions">
+        <button type="button" id="generate-btn" class="btn-primary">Generate Dependency Action Plan</button>
+        <button type="button" id="reset-btn" class="btn-secondary">Clear Selection</button>
+      </div>
+    </section>
+
+    <section id="results-section" class="results hidden">
+      <div class="results-header">
+        <h2>2. Your Ordered Housing Action Plan</h2>
+        <span id="summary-pill" class="pill">0 barriers analyzed</span>
+      </div>
+      <div id="dependency-alert" class="alert-box hidden"></div>
+      <div id="action-plan-list" class="plan-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Privacy-First Research Prototype:</strong> Zero personal information is collected, stored, or transmitted. Does not determine legal eligibility or assign predictive risk scores.</p>
+      <p class="meta">Independent Civic Policy & Technology Project • Data verified against LA County public agency guidelines (Dec 2026).</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

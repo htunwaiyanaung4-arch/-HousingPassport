@@ -21,131 +21,130 @@
         {
           "name": "LA County Homelessness Prevention Unit (HPU)",
           "type": "Flexible Financial Assistance & Case Management",
-
-"contact": "(213) 752-1900 | homeless.lacounty.gov",
-"documents_needed": ["Proof of LA County residency", "Proof of housing instability", "Income verification"]
-}
-]
-},
-{
-"id": "missing_id",
-"title": "Missing government identification",
-"priority": 1,
-"category": "Root Identity Prerequisite",
-"prerequisites": [],
-"unlocks": ["unpaid_utilities", "eviction_record", "security_deposit", "voucher_navigation"],
-"catch_22": "Getting a California ID requires a birth certificate, while getting a birth certificate requires notarized ID—unless waived via homeless service certification.",
-"action_summary": "Obtain a signed DMV Form DL 937 fee waiver and AB 1733 birth certificate waiver through a verified LA County service provider first.",
-"resources": [
-{
-"name": "California DMV (Form DL 937 Fee Waiver)",
-"type": "No-Fee State ID",
-"contact": "dmv.ca.gov (requires signed DL 937 from verified provider)",
-"documents_needed": ["Signed Form DL 937", "Birth certificate or secondary identity verification"]
-},
-{
-"name": "LA County Registrar-Recorder (AB 1733 Waiver)",
-"type": "Free Certified Birth Certificate",
-"contact": "lavote.gov | (800) 201-8999",
-"documents_needed": ["Affidavit of Homeless Status signed by homeless service agency"]
-},
-{
-"name": "Inner City Law Center (ICLC)",
-"type": "Vital Document & Legal Navigation",
-"contact": "(213) 891-2880 | innercitylaw.org",
-"documents_needed": ["Any available records or intake screening"]
-}
-]
-},
-{
-"id": "eviction_record",
-"title": "Previous eviction record",
-"priority": 1,
-"category": "Screening & Legal Clearance",
-"prerequisites": ["missing_id"],
-"unlocks": ["security_deposit", "voucher_navigation"],
-"catch_22": "Automated screening software rejects applicants for dismissed or masked Unlawful Detainer filings unless verified and disputed.",
-"action_summary": "Pull your court case status and tenant screening reports to confirm CA masking protections or seal eligible records before applying.",
-"resources": [
-{
-"name": "Legal Aid Foundation of Los Angeles (LAFLA)",
-"type": "Eviction Record Clearing & Tenant Defense",
-"contact": "(800) 399-4529 | lafla.org",
-"documents_needed": ["Government ID", "Unlawful Detainer court case number", "Income verification"]
-},
-{
-"name": "Stanley Mosk Courthouse Housing Self-Help Center",
-"type": "Court Record Lookup & Legal Assistance",
-"contact": "111 N. Hill St., Room 115, Los Angeles, CA 90012",
-"documents_needed": ["Government ID", "Case number or approximate filing date"]
-}
-]
-},
-{
-"id": "unpaid_utilities",
-"title": "Unpaid utility bills",
-"priority": 2,
-"category": "Pre-Move-In Utility Clearance",
-"prerequisites": ["missing_id"],
-"unlocks": ["voucher_navigation"],
-"catch_22": "New leases and voucher inspections require active utilities, which can be blocked by past arrears unless enrolled in forgiveness or LIHEAP.",
-"action_summary": "Enroll in utility Arrearage Management Plans (AMP) and apply for LIHEAP debt relief to clear turn-on blocks.",
-"resources": [
-{
-"name": "SoCalGas / SCE Arrearage Management Plan (AMP) & CARE",
-"type": "Utility Debt Forgiveness & Bill Discount",
-"contact": "socalgas.com | sce.com",
-"documents_needed": ["Government ID", "Past-due account number", "Medi-Cal/CalFresh or income proof"]
-},
-{
-"name": "LIHEAP via PACE / Maravilla Foundation",
-"type": "One-Time Past-Due Energy Assistance",
-"contact": "pacela.org | maravilla.org",
-"documents_needed": ["Government ID", "Social Security card", "Most recent utility bill", "Household income proof"]
-}
-]
-},
-{
-"id": "voucher_navigation",
-"title": "Difficulty using a housing voucher",
-"priority": 2,
-"category": "Subsidy Lease-Up Coordination",
-"prerequisites": ["missing_id", "eviction_record", "unpaid_utilities"],
-"unlocks": ["security_deposit"],
-"catch_22": "Vouchers expire within 60-120 days if landlords reject packets due to deposit gaps or inspection delays.",
-"action_summary": "Connect with housing navigators, request deadline extensions early, and pair your voucher with landlord incentive programs.",
-"resources": [
-{
-"name": "HACLA (City of LA) / LACDA (LA County)",
-"type": "Voucher Navigation & Landlord Incentives",
-"contact": "hacla.org | lacda.org",
-"documents_needed": ["Active Voucher Packet", "Government ID", "Income & household verification"]
-}
-]
-},
-{
-"id": "security_deposit",
-"title": "Unable to afford security deposit",
-"priority": 3,
-"category": "Move-In Closing Assistance",
-"prerequisites": ["missing_id", "eviction_record"],
-"unlocks": [],
-"catch_22": "Deposit grants require an identified unit and a landlord W-9, so screening blockers must be cleared first.",
-"action_summary": "Once you pass initial screening on a target unit, request an Intent-to-Rent form and landlord W-9 to unlock move-in deposit funds.",
-"resources": [
-{
-"name": "211 LA / Coordinated Entry System (CES)",
-"type": "Flexible Housing Subsidy Pool & Move-In Aid",
-"contact": "Dial 2-1-1 | 211la.org",
-"documents_needed": ["Government ID", "Landlord Intent-to-Rent form", "Landlord W-9", "Income or voucher verification"]
-},
-{
-"name": "LA County DPSS CalWORKs Homeless Assistance",
-"type": "Family Security Deposit & Move-In Grants",
-"contact": "(866) 613-3777 | dpss.lacounty.gov",
-"documents_needed": ["Government ID", "Birth certificates for children", "Landlord lease/Intent-to-Rent", "Income proof"]
-}
-]
-}
-]
+          "contact": "(213) 752-1900 | homeless.lacounty.gov",
+          "documents_needed": ["Proof of LA County residency", "Proof of housing instability", "Income verification"]
+        }
+      ]
+    },
+    {
+      "id": "missing_id",
+      "title": "Missing government identification",
+      "priority": 1,
+      "category": "Root Identity Prerequisite",
+      "prerequisites": [],
+      "unlocks": ["unpaid_utilities", "eviction_record", "security_deposit", "voucher_navigation"],
+      "catch_22": "Getting a California ID requires a birth certificate, while getting a birth certificate requires notarized ID—unless waived via homeless service certification.",
+      "action_summary": "Obtain a signed DMV Form DL 937 fee waiver and AB 1733 birth certificate waiver through a verified LA County service provider first.",
+      "resources": [
+        {
+          "name": "California DMV (Form DL 937 Fee Waiver)",
+          "type": "No-Fee State ID",
+          "contact": "dmv.ca.gov (requires signed DL 937 from verified provider)",
+          "documents_needed": ["Signed Form DL 937", "Birth certificate or secondary identity verification"]
+        },
+        {
+          "name": "LA County Registrar-Recorder (AB 1733 Waiver)",
+          "type": "Free Certified Birth Certificate",
+          "contact": "lavote.gov | (800) 201-8999",
+          "documents_needed": ["Affidavit of Homeless Status signed by homeless service agency"]
+        },
+        {
+          "name": "Inner City Law Center (ICLC)",
+          "type": "Vital Document & Legal Navigation",
+          "contact": "(213) 891-2880 | innercitylaw.org",
+          "documents_needed": ["Any available records or intake screening"]
+        }
+      ]
+    },
+    {
+      "id": "eviction_record",
+      "title": "Previous eviction record",
+      "priority": 1,
+      "category": "Screening & Legal Clearance",
+      "prerequisites": ["missing_id"],
+      "unlocks": ["security_deposit", "voucher_navigation"],
+      "catch_22": "Automated screening software rejects applicants for dismissed or masked Unlawful Detainer filings unless verified and disputed.",
+      "action_summary": "Pull your court case status and tenant screening reports to confirm CA masking protections or seal eligible records before applying.",
+      "resources": [
+        {
+          "name": "Legal Aid Foundation of Los Angeles (LAFLA)",
+          "type": "Eviction Record Clearing & Tenant Defense",
+          "contact": "(800) 399-4529 | lafla.org",
+          "documents_needed": ["Government ID", "Unlawful Detainer court case number", "Income verification"]
+        },
+        {
+          "name": "Stanley Mosk Courthouse Housing Self-Help Center",
+          "type": "Court Record Lookup & Legal Assistance",
+          "contact": "111 N. Hill St., Room 115, Los Angeles, CA 90012",
+          "documents_needed": ["Government ID", "Case number or approximate filing date"]
+        }
+      ]
+    },
+    {
+      "id": "unpaid_utilities",
+      "title": "Unpaid utility bills",
+      "priority": 2,
+      "category": "Pre-Move-In Utility Clearance",
+      "prerequisites": ["missing_id"],
+      "unlocks": ["voucher_navigation"],
+      "catch_22": "New leases and voucher inspections require active utilities, which can be blocked by past arrears unless enrolled in forgiveness or LIHEAP.",
+      "action_summary": "Enroll in utility Arrearage Management Plans (AMP) and apply for LIHEAP debt relief to clear turn-on blocks.",
+      "resources": [
+        {
+          "name": "SoCalGas / SCE Arrearage Management Plan (AMP) & CARE",
+          "type": "Utility Debt Forgiveness & Bill Discount",
+          "contact": "socalgas.com | sce.com",
+          "documents_needed": ["Government ID", "Past-due account number", "Medi-Cal/CalFresh or income proof"]
+        },
+        {
+          "name": "LIHEAP via PACE / Maravilla Foundation",
+          "type": "One-Time Past-Due Energy Assistance",
+          "contact": "pacela.org | maravilla.org",
+          "documents_needed": ["Government ID", "Social Security card", "Most recent utility bill", "Household income proof"]
+        }
+      ]
+    },
+    {
+      "id": "voucher_navigation",
+      "title": "Difficulty using a housing voucher",
+      "priority": 2,
+      "category": "Subsidy Lease-Up Coordination",
+      "prerequisites": ["missing_id", "eviction_record", "unpaid_utilities"],
+      "unlocks": ["security_deposit"],
+      "catch_22": "Vouchers expire within 60-120 days if landlords reject packets due to deposit gaps or inspection delays.",
+      "action_summary": "Connect with housing navigators, request deadline extensions early, and pair your voucher with landlord incentive programs.",
+      "resources": [
+        {
+          "name": "HACLA (City of LA) / LACDA (LA County)",
+          "type": "Voucher Navigation & Landlord Incentives",
+          "contact": "hacla.org | lacda.org",
+          "documents_needed": ["Active Voucher Packet", "Government ID", "Income & household verification"]
+        }
+      ]
+    },
+    {
+      "id": "security_deposit",
+      "title": "Unable to afford security deposit",
+      "priority": 3,
+      "category": "Move-In Closing Assistance",
+      "prerequisites": ["missing_id", "eviction_record"],
+      "unlocks": [],
+      "catch_22": "Deposit grants require an identified unit and a landlord W-9, so screening blockers must be cleared first.",
+      "action_summary": "Once you pass initial screening on a target unit, request an Intent-to-Rent form and landlord W-9 to unlock move-in deposit funds.",
+      "resources": [
+        {
+          "name": "211 LA / Coordinated Entry System (CES)",
+          "type": "Flexible Housing Subsidy Pool & Move-In Aid",
+          "contact": "Dial 2-1-1 | 211la.org",
+          "documents_needed": ["Government ID", "Landlord Intent-to-Rent form", "Landlord W-9", "Income or voucher verification"]
+        },
+        {
+          "name": "LA County DPSS CalWORKs Homeless Assistance",
+          "type": "Family Security Deposit & Move-In Grants",
+          "contact": "(866) 613-3777 | dpss.lacounty.gov",
+          "documents_needed": ["Government ID", "Birth certificates for children", "Landlord lease/Intent-to-Rent", "Income proof"]
+        }
+      ]
+    }
+  ]
 }
